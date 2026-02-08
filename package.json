@@ -1,0 +1,20 @@
+{
+  "name": "dungoner",
+  "version": "1.0.0",
+  "description": "Cross-platform engine for text-based role-playing games with AI",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @dungoner/web dev",
+    "dev:server": "pnpm --filter @dungoner/server dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "keywords": ["rpg", "game-engine", "ai", "text-based"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
